@@ -1,0 +1,38 @@
+*{
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.inputs{
+    height: 90vh;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+@media (max-width: 1000px) and (min-width: 400px){
+    .txtInput{
+        min-width: 200px;
+        max-width: 500px;
+    }
+}
+
+.txtInput{
+    height: 5vh;
+    width: 20%;
+    border-radius: 10px;
+    font-size: 20px;
+    border-color: #000;
+}
+.btnInput{
+    height: 7vh;
+    width: 25vh;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #007bff;
+    font-size: 20px;
+    color: #000;
+    border: transparent;
+}

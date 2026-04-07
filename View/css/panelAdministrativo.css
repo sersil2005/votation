@@ -1,0 +1,292 @@
+    * {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+    }
+
+    .cabezera {
+        background: #b9b8b87a;
+        padding: 25px 25px;
+        font-size: 30px;
+    }
+
+    .menu {
+        height: 55px;
+        width: 100%;
+        margin-bottom: 50px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .menu ul {
+        max-width: 150vh;
+        min-width: 50vh;
+        display: flex;
+        /* Habilita flexbox */
+        justify-content: space-around;
+        /* Distribuye los elementos horizontalmente */
+        list-style: none;
+        /* Elimina los puntos de la lista */
+        padding: 0;
+        /* Elimina el padding por defecto */
+        margin-left: 20px;
+        column-gap: 35px;
+        height: 100%;
+    }
+
+    .menu>ul>li>button {
+        height: 100%;
+        transition: all .2s ease-in-out;
+        background-color: transparent;
+    }
+
+    .menu>ul>li>button:hover {
+        background-color: #000;
+        color: #fff;
+        border-radius: 5px;
+    }
+
+    .ingreso {
+        text-transform: uppercase;
+        display: flex;
+        justify-content: center;
+        margin-top: 25vh;
+    }
+
+    .formRegister {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        height: auto;
+        width: 60%;
+        align-items: center;
+        position: relative;
+        background-color: #f5f5f5;
+        border-radius: 10px;
+        padding: 45px 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        /* sombra moderna */
+        flex-wrap: wrap;
+        position: absolute;
+        top: 0%;
+        left: 15%;
+    }
+    
+    .formRegister>h2 {
+        position: absolute;
+        top: 10px;
+        left: 30px;
+        font-size: 24px;
+        color: #333;
+    }
+
+    .col {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .col input[type="text"],
+    .col input[type="date"] {
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 8px 12px;
+        height: 25px;
+        width: 320px;
+        background-color: #fff;
+        font-size: 16px;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .col input[type="text"]:focus,
+    .col input[type="date"]:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+        outline: none;
+    }
+
+    .col>#image {
+        padding-top: 4px;
+    }
+
+    .close-btn {
+        position: absolute;
+        top: 10px;
+        right: 15px;
+        background: none;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        color: #666;
+        transition: color 0.3s ease;
+    }
+
+    .close-btn:hover {
+        color: #dc3545;
+    }
+
+    .formRegister > .send > #send {
+        font-size: 20px;
+        position: absolute;
+        bottom: 10px;
+        right: 40%;
+        cursor: pointer;
+    }
+    .contenido {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 0vh;
+        padding-bottom: 20vh;
+    }
+
+    .alumnos {
+        display: none;
+        justify-content: center;
+        flex-direction: column;
+        width: 130vh;
+        position: relative;
+    }
+
+    .alumnos>h2 {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+
+    .partidoPolitico {
+        display: none;
+        justify-content: center;
+        flex-direction: column;
+        width: 170vh;
+    }
+
+    .partidoPolitico>h2 {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+
+    .cadidatoPolitico {
+        display: none;
+        justify-content: center;
+        flex-direction: column;
+        width: 130vh;
+        position: relative;
+    }
+
+    .cadidatoPolitico>h2 {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+
+    .votos {
+        display: none;
+        justify-content: center;
+        flex-direction: column;
+        width: 130vh;
+        position: relative;
+    }
+
+    .votos>h2 {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+
+    table {
+        border-collapse: collapse;
+    }
+
+    th,
+    tr,
+    td {
+        border: 1px solid #000;
+        height: 45px;
+        vertical-align: middle;
+        text-align: center;
+    }
+
+    tr {
+        text-align: center;
+    }
+
+    tr:nth-child(odd) td {
+        background-color: #b9b8b8d0;
+    }
+
+    td {
+        text-align: center;
+    }
+
+    thead {
+        background-color: #080808;
+        color: #fff;
+        height: 50px;
+    }
+
+    button {
+        border: none;
+        cursor: pointer;
+        text-transform: uppercase;
+        font-size: 15px;
+    }
+
+    a {
+        text-decoration: none;
+        color: #000;
+    }
+
+    .danger {
+        background-color: #ff0000;
+        height: 30px;
+        width: 100px;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+    }
+
+    .edit {
+        background-color: yellow;
+        height: 30px;
+        width: auto;
+        min-width: 70px;
+        max-width: 100%;
+        border-radius: 5px;
+        border: none;
+    }
+
+    .add {
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        top: 0vh;
+        right: 0vh;
+        column-gap: 10px;
+    }
+
+    .add>button {
+        background-color: #0077ff;
+        height: 50px;
+        width: 140px;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+
+    .add>.download-button {
+        background-color: #ffff00;
+        height: 50px;
+        width: 140px;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+    .add>.danger-analitic{
+        background-color: #ff0000;
+        height: 50px;
+        width: 140px;
+        border-radius: 5px;
+        font-weight: bold;
+    }

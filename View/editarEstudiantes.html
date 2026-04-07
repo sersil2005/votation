@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Estudiantes</title>
+    <link rel="stylesheet" href="./css/editarEstudiantes.css">
+</head>
+
+<body>
+    <div class="container">
+        <!--Esto es para editar un estudiante en la db-->
+        <form method="post" class="formEdited" id="idFormEdited">
+            <!-- <button class="btnCerrar" id="btnCerrar">x</button> -->
+            <h2>Editar Estudiante</h2>
+            <div class="col">
+                <label for="name">Nombre:</label>
+                <input type="text" name="nameOne" id="name">
+            </div>
+            <div class="col">
+                <label for="lastName">Apellido:</label>
+                <input type="text" name="lastNameOne" id="lastName">
+            </div>
+            <div class="col">
+                <label for="user">Usuario:</label>
+                <input type="text" name="user" id="user">
+            </div>
+            <div class="send">
+                <input type="submit" name="submit" id="send edit" class="edit" value="Editar">
+            </div>
+        </form>
+    </div>
+</body>
+<script src="./js/editarEstudiantes.js"></script>
+
+</html>

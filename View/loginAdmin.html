@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Administrativo</title>
+    <link rel="stylesheet" href="./css/loginAdministrativo.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Acceso Administrador</h2>
+        <form action="../Controler/loginAdministradorCll.php" method="POST">
+          <input type="text" name="usuario" placeholder="Usuario(nombre)" required="">
+          <input type="password" name="clave" placeholder="Contraseña(documento)" required="">
+          <input type="submit" value="Iniciar Sesión">
+        </form>
+    </div>
+    <div class="error">
+      <p></p>
+    </div>
+    <script src="./js/loginAdmin.js"></script>
+</body>
+</html>

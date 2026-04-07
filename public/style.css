@@ -1,0 +1,95 @@
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #bbbbbb3a;
+}
+select{
+    position: absolute;
+    left: 5vh;
+    top: 5vh;
+}
+#go{
+    position: absolute;
+    left: 35vh;
+    top: 5vh;
+}
+.container{
+    background-color: #010f2e;
+    width: 400px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    padding-bottom: 50vh;
+}
+h2{
+    color: #fff;
+}
+.inputs{
+    height: 100%;
+}
+.inputs > p{
+    color: #fff;
+}
+.inputemail, .inputpass{
+    height: 8vh;
+    border-radius: 10px;
+    font-size: 20px;
+    border-color: #000;
+    border: none;
+}
+
+.btninput{
+    height: 7vh;
+    width: 100%;
+    border-radius: 10px;
+    background-color: #0c66c7;
+    font-size: 20px;
+    color: #fff;
+    border: transparent;
+    transition: background 0.3s;
+    margin-top: 20px;
+}
+.btninput:hover{
+    background-color: #024388;
+}
+.forgotPass{
+    font-size: 18px;
+}
+.forgotPass > a{
+    display: flex;
+    color: #fff;
+}
+#selectAdmin{
+    background: none;
+    border: 2px solid #0000002a;
+    border-radius: 5px;
+    width: 180px;
+    font-size: 20px;
+    margin-right: 30px;
+}
+#go{
+    width: 90px;
+    height: 30px;
+    background: #010f2e;
+    border: 1px solid #000;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 100;
+    display: none;
+    border-radius: 5px;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.3s;
+}
+#go:hover{
+    background-color: #0056b3;
+}

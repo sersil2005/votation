@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio de Sesion</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <select name="" class="option" id="selectAdmin">
+    <option value="study" id="study">Estudiante</option>
+    <option value="admin" id="admin">Administrador</option>
+  </select>
+  <button id="go">Ir</button>
+
+  <div class="container">
+    <form method="post" action="../Controler/loginController.php">
+      <div class="inputs">
+        <h2>Please Sign in</h2>
+        <p>Email:</p>
+        <input type="email" name="user" class="inputemail" required>
+        <p>Password:</p>
+        <input type="password" name="pass" class="inputpass" required>
+        <p class="forgotPass">Forgot your password?<a href="../View/recuperarClave.html">Click here!!!</a></p>
+        <p class="forgotPass">Create an acount?<a href="../View/crearUsuario.html">Click here!!!</a></p>
+        <div>
+          <button type="submit" class="btninput">Log In</button>
+        </div>
+      </div>
+    </form>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

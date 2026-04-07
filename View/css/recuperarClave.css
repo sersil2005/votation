@@ -1,0 +1,54 @@
+*{
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #bbbbbb3a;
+}
+.container{
+    background-color: #010f2e;
+    width: 450px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    padding-bottom: 50vh;
+}
+h2{
+    color: #fff;
+    width: 90%;
+    padding-bottom: 10%;
+}
+.inputs{
+    height: 100%;
+}
+.inputs > p{
+    color: #fff;
+}
+.inputemail, .inputpass{
+    height: 8vh;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 20px;
+    border-color: #000;
+    border: none;
+}
+.btninput{
+    height: 7vh;
+    width: 100%;
+    border-radius: 10px;
+    background-color: #0c66c7;
+    font-size: 20px;
+    color: #fff;
+    border: transparent;
+    transition: background 0.3s;
+    margin-top: 60px;
+}
+.btninput:hover{
+    background-color: #024388;
+}

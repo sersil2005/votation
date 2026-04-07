@@ -1,0 +1,71 @@
+  * {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    background-color: #ffffff; 
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .login-container{
+    background-color: #1e2a38;
+    width: 450px;
+    color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  .login-container h2{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
+  .login-container input[type="text"],
+  .login-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 3px;
+    font-size: 16px;
+  }
+  .login-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;  
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  .login-container input[type="submit"]:hover {
+    background-color: #0056b3;
+  }
+
+  .error{
+    display: none;
+    position: absolute;
+    top: 10vh;
+    background-color: #ff9696bd;
+    border: solid 1px red;
+    height: 10vh;
+    justify-content: center;
+    align-items: center;
+    width: 99%;
+    border-radius: 8px;
+  }
+  .error > p {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }

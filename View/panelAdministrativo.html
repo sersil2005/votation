@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Administrativo</title>
+    <link rel="stylesheet" href="./css/panelAdministrativo.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="cabezera">
+            <h2>Bienvenido al Panel Administrativo.</h2>
+        </div>
+        <div class="menu">
+            <ul>
+                <li><button id="btn-alumnos">Alumnos</button></li>
+                <li><button id="btn-partidoPolitico">Partido Político</button></li>
+                <li><button id="btn-candidatoPolitico">Lideres de Partidos Políticos</button></li>
+                <li><button id="btn-votos">Votos</button></li>
+                <li><button id="btn-cerrar">cerrar sesion</button></li>
+            </ul>
+        </div>
+        <div class="ingreso">
+            <h1>Ingresaste como administrador.</h1>
+        </div>
+        <div class="contenido">
+            <!--Esta es la tabla que muestra los alumnos-->
+            <div class="alumnos" id="alumnos">
+                <h2>Alumnos</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Nombre</th>
+                            <th>Apellido</th>
+                            <th>Usuario</th>
+                            <th colspan="3">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tAlumnos">
+                    </tbody>
+                </table>
+
+                <div class="add download">
+                    <button class="add-buttom download-buttom">Agregar</button>
+                </div>
+
+                <!--Esto es para agregar un estudiante en la db-->
+                <form method="post" class="formRegister">
+                    <button class="close-btn" id="btnCerrar">×</button>
+                    <h2>Agregar Candidato</h2>
+                    <div class="col">
+                        <label for="name">Nombre:</label>
+                        <input type="text" name="nameOne" id="name">
+                    </div>
+                    <div class="col">
+                        <label for="lastName">Apellido:</label>
+                        <input type="text" name="lastNameOne" id="lastName">
+                    </div>
+                    <div class="col">
+                        <label for="user">usuario:</label>
+                        <input type="text" name="user" id="user">
+                    </div>
+                    <div class="send">
+                        <input type="submit" name="submit" id="send" class="edit" value="Registrar">
+                    </div>
+                </form>
+            </div>
+
+            <!--Esta es la tabla que muestra los partidos politicos-->
+            <div class="partidoPolitico" id="partidoPolitico">
+                <h2>Partido Político</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Nombre</th>
+                            <th>Fecha de Creación</th>
+                            <th>Logotipo</th>
+                            <th>Candidato</th>
+                            <th>Id. Candidato</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tParty">
+                    </tbody>
+                </table>
+            </div>
+
+            <!--Esta es la tabla que muestra los candidatos de los partidos políticos y agregar-->
+            <!--<td><button class="danger">Eliminar</a></button></td>-->
+            <!--<td><button class="edit">Editar</a></button></td>-->
+            <div class="cadidatoPolitico" id="cadidatoPolitico">
+                <h2>Candidatos</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Nombre</th>
+                            <th>Apellidos</th>
+                            <!--<th colspan="2">Acciones</th>-->
+                        </tr>
+                    </thead>
+                    <tbody id="tCandidate">
+                    </tbody>
+                </table>
+                <!--<div class="add download">
+                    <button class="add-buttom download-buttom">Agregar</button>
+                </div>-->
+            </div>
+
+
+
+            <!--Esta es la tabla que muestra votos-->
+            <div class="votos" id="votos">
+                <h2>Votos</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Votante</th>
+                            <th>Partido</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tStudentVote">
+                        <tr>
+                            <td>1</td>
+                            <td>Prueba</td>
+                            <td>Prueba</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="add download">
+                    <!--Descargar el excel del total de las votaciones-->
+                    <button class="add-buttom download-button">Descargar Excel</button>
+                    <!--Abrir alert donde muestre cuantos votos a tenido cada partido-->
+                    <button class="danger danger-analitic">Analizar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="./js/panelAdministrativo.js"></script>
+<script>
+</script>
+
+</html>

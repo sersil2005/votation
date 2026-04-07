@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear Usuario</title>
+  <link rel="stylesheet" href="../View/css/crearUsuario.css">
+</head>
+<!---->
+
+<body>
+  <form method="post" id="form-create">
+    <div class="inputs">
+      <h2>Por favor registre sus datos</h2>
+      <p>Nombre:</p>
+      <input type="text" name="nombre" id="name" class="txtInput" required>
+      <p>Apellido:</p>
+      <input type="text" name="apellido" id="lastName" class="txtInput" required>
+      <p>Usuario:</p>
+      <input type="email" name="usuario" id="user" class="txtInput" required>
+      <p>Contraseña:</p>
+      <input type="password" name="contraseña" id="txtPass" class="txtInput" required>
+      <p>Confirmar Contraseña:</p>
+      <input type="password" name="verificarContraseña" id="txtPassVerification" class="txtInput" required>
+      <div>
+        <button type="submit" id="btnInput" class="btnInput">Registrar</button>
+      </div>
+    </div>
+  </form>
+
+</body>
+<script src="./js/crearUsuario.js"></script>
+
+</html>

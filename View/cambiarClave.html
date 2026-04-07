@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiar Contraseña</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        font-size: 20px;
+    }
+
+    .container {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .form-chancePass {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 450px;
+        height: 400px;
+        background-color: #010f2e;
+        border-radius: 15px;
+    }
+
+    .inputs>h2,
+    p {
+        width: 100%;
+        color: white;
+    }
+
+    .inputs>input,
+    .button>.btninput {
+        height: 40px;
+        width: 100%;
+        border-radius: 5px;
+        border: none;
+    }
+
+    .button>.btninput {
+        margin-top: 25px;
+        background-color: #0c66c7;
+        color: white;
+        transition: background 0.3s;
+    }
+
+    .button>.btninput:hover {
+        background-color: #024388;
+    }
+
+    .inputs,
+    .button>.btninput {
+        width: 340px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        row-gap: 10px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <form method="post" id="form-chancePass" class="form-chancePass">
+            <div class="inputs">
+                <h2>Cambiar Contraseña</h2>
+                <p>Escribe tu correo:</p>
+                <input type="email" name="user" class="inputemail" id="user" required>
+                <p>Escribir Contraseña:</p>
+                <input type="password" name="" class="inputemail" id="pass" required>
+                <p>Confirmar Contraseña:</p>
+                <input type="password" name="" class="inputemail" id="confirmPass" required>
+                <div class="button">
+                    <button type="submit" class="btninput" id="btninput">Envíar</button>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script src="./js/cambiarClave.js"></script>
+</body>
+
+</html>
